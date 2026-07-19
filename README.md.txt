@@ -13,7 +13,7 @@ This project features an upgradeable smart contract implemented using the **UUPS
 ## Technical Features & Architecture
 1. **UUPS Proxy Pattern:** Implements the UUPS standard for efficient gas consumption and secure contract upgradeability.
 2. **UUPSUpgradeable & Initializable:** Replaces the traditional constructor with an `initialize` function to prevent unauthorized access post-deployment.
-3. **Security-First Architecture:** Restricts the `_authorizeUpgrade` method to the contract owner (`OwnableUpgradeable`), ensuring only authorized entities can perform upgrades.
+3. **Security-First Architecture:** Restricts the `_authorizeUpgrade` method to the contract owner (`OwnableUpgradeable`), ensuring only authorized entities can perform upgrades..
 4. **Data Management:** Implements secure methods for managing on-chain data with controlled access.
 
 ## Tech Stack
